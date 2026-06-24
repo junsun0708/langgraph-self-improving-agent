@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+.env
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (just in case)
+node_modules/
+
+# Logs / runtime
+*.log
+logs/
+runs/
+.cache/
+output/
+*.sqlite
+*.db
+
+# Docs (per global rule)
+docs_private/

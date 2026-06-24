@@ -1,0 +1,7 @@
+# 예제 task 모음 (한 줄에 하나)
+# 사용: python -m app.main "$(sed -n '3p' examples/tasks.txt)"
+
+LangGraph Self-Improving Agent 패턴 한 페이지 요약 (배경/접근/효과 + 정량 지표)
+LangChain LCEL 의 핵심 5줄 요약
+LangGraph 의 conditional edge 패턴이 self-improving 루프에 적합한 이유
+FastAPI + SQLModel 기반 멀티 테넌시 설계 한 페이지 제안
